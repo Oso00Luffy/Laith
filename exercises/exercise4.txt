@@ -1,0 +1,33 @@
+EXERCISE 4: If/Else Decision Making
+===================================
+
+Difficulty: MEDIUM ⭐⭐
+
+TASK:
+Write a program that:
+1. Gets a number from the user
+2. Prints "Even" if the number is even
+3. Prints "Odd" if the number is odd
+
+HINT: Use modulo (%) operator
+
+SOLUTION:
+#include <stdio.h>
+
+int main() {
+    int num;
+    
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    
+    if (num % 2 == 0) {
+        printf("Even\n");
+    } else {
+        printf("Odd\n");
+    }
+    return 0;
+}
+
+---
+
+KEY: == means comparison, not assignment!

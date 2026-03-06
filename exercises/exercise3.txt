@@ -1,0 +1,33 @@
+EXERCISE 3: Input from User
+===========================
+
+Difficulty: EASY ⭐⭐
+
+TASK:
+Write a program that:
+1. Gets a number from the user
+2. Gets another number from the user
+3. Adds them and prints the result
+
+SOLUTION:
+#include <stdio.h>
+
+int main() {
+    int a, b;
+    
+    printf("Enter first number: ");
+    scanf("%d", &a);
+    
+    printf("Enter second number: ");
+    scanf("%d", &b);
+    
+    printf("Sum: %d\n", a + b);
+    return 0;
+}
+
+---
+
+REMEMBER:
+- Always use & with scanf() for integers
+- Use %d for integers
+- Don't forget the newlines \n

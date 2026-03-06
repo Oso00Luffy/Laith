@@ -1,0 +1,27 @@
+EXERCISE 2: Variables and Basic Math
+====================================
+
+Difficulty: EASY ⭐
+
+TASK:
+Write a program that:
+1. Stores two numbers in variables
+2. Adds them together
+3. Prints the result
+
+SOLUTION:
+#include <stdio.h>
+
+int main() {
+    int num1 = 10;
+    int num2 = 20;
+    int sum = num1 + num2;
+    
+    printf("%d + %d = %d\n", num1, num2, sum);
+    return 0;
+}
+
+---
+
+DO THIS TOO:
+Write similar programs for subtraction and multiplication.

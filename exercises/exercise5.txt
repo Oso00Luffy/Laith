@@ -1,0 +1,34 @@
+EXERCISE 5: For Loop - Printing Numbers
+========================================
+
+Difficulty: MEDIUM ⭐⭐
+
+TASK:
+Write a program using a for loop that:
+Prints numbers from 1 to 10 (one per line)
+
+SOLUTION:
+#include <stdio.h>
+
+int main() {
+    for (int i = 1; i <= 10; i++) {
+        printf("%d\n", i);
+    }
+    return 0;
+}
+
+---
+
+OTHER EXAMPLES:
+
+// Print even numbers from 2 to 20
+for (int i = 2; i <= 20; i = i + 2) {
+    printf("%d\n", i);
+}
+
+// Print sum of 1 to 5
+int sum = 0;
+for (int i = 1; i <= 5; i++) {
+    sum = sum + i;
+}
+printf("Sum: %d\n", sum);

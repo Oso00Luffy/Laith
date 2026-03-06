@@ -1,0 +1,32 @@
+EXERCISE 7: Functions - Simple Program
+======================================
+
+Difficulty: MEDIUM-HARD ⭐⭐⭐
+
+TASK:
+Write a program with a function that:
+1. Takes two numbers
+2. Returns their sum
+3. Call it from main() and print the result
+
+SOLUTION:
+#include <stdio.h>
+
+int add(int a, int b) {
+    return a + b;
+}
+
+int main() {
+    int x = 10, y = 20;
+    int result = add(x, y);
+    printf("10 + 20 = %d\n", result);
+    return 0;
+}
+
+---
+
+IMPORTANT:
+- Function goes BEFORE main()
+- return type: int, void, float, etc.
+- return statement sends value back
+- Call function by name: add(5, 3)

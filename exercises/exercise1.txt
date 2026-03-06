@@ -1,0 +1,28 @@
+EXERCISE 1: Hello World & Simple Output
+========================================
+
+Difficulty: EASY ⭐
+
+TASK:
+Write a program that prints:
+"Welcome to C Programming!"
+
+SOLUTION:
+#include <stdio.h>
+
+int main() {
+    printf("Welcome to C Programming!\n");
+    return 0;
+}
+
+---
+
+VARIATION: Print multiple lines
+#include <stdio.h>
+
+int main() {
+    printf("Name: Laith\n");
+    printf("Age: 20\n");
+    printf("Class: 2nd Year\n");
+    return 0;
+}

@@ -1,0 +1,43 @@
+EXERCISE 8: Arrays - Storing Multiple Values
+==============================================
+
+Difficulty: MEDIUM-HARD ⭐⭐⭐
+
+TASK:
+Write a program that:
+1. Creates an array of 5 numbers
+2. Uses a for loop to print each number
+
+SOLUTION:
+#include <stdio.h>
+
+int main() {
+    int arr[5] = {10, 20, 30, 40, 50};
+    
+    for (int i = 0; i < 5; i++) {
+        printf("%d\n", arr[i]);
+    }
+    return 0;
+}
+
+---
+
+DO THIS TOO:
+Modify to find the SUM of all elements:
+
+#include <stdio.h>
+
+int main() {
+    int arr[5] = {10, 20, 30, 40, 50};
+    int sum = 0;
+    
+    for (int i = 0; i < 5; i++) {
+        sum = sum + arr[i];
+    }
+    printf("Sum: %d\n", sum);
+    return 0;
+}
+
+---
+
+KEY REMEMBER: Arrays start at index 0!

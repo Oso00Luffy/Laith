@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en" id="htmlElement">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C Programming Learning Guide - For Laith</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <div>
+                    <h1>🚀 <span data-en="C Programming Learning Guide" data-ar="دليل تعلم برمجة C">C Programming Learning Guide</span></h1>
+                    <p class="subtitle"><span data-en="Learn C programming from the basics! Created for Laith 🎓" data-ar="تعلم برمجة C من الأساسيات! تم إنشاؤها لـ Laith 🎓">Learn C programming from the basics! Created for Laith 🎓</span></p>
+                </div>
+                <button class="language-toggle" onclick="toggleLanguage()">
+                    <span class="lang-btn active" id="enBtn">English</span>
+                    <span class="lang-separator">/</span>
+                    <span class="lang-btn" id="arBtn">العربية</span>
+                </button>
+            </div>
+        </header>
+
+        <nav class="navbar">
+            <button class="nav-btn active" onclick="showSection('home')" data-en="Home" data-ar="الرئيسية">Home</button>
+            <button class="nav-btn" onclick="showSection('lessons')" data-en="Lessons" data-ar="الدروس">Lessons</button>
+            <button class="nav-btn" onclick="showSection('examples')" data-en="Examples" data-ar="أمثلة">Examples</button>
+            <button class="nav-btn" onclick="showSection('exercises')" data-en="Exercises" data-ar="تمارين">Exercises</button>
+            <button class="nav-btn" onclick="showSection('puzzles')" data-en="Puzzles" data-ar="ألغاز">Puzzles</button>
+            <button class="nav-btn" onclick="showSection('resources')" data-en="Resources" data-ar="موارد">Resources</button>
+        </nav>
+
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <h2><span data-en="Welcome to Your C Programming Study Guide!" data-ar="مرحبا بك في دليل دراسة برمجة C!">Welcome to Your C Programming Study Guide!</span> 👋</h2>
+            <div class="welcome-content">
+                <div class="info-box">
+                    <p><span data-en="Hi Laith! This guide is designed to help you pass your C programming university subject. We focus on what you NEED to know for your exams." data-ar="مرحبا Laith! هذا الدليل مصمم لمساعدتك على اجتياز امتحان برمجة C. نركز على ما تحتاج إلى معرفته للامتحانات.">Hi Laith! This guide is designed to help you pass your C programming university subject. We focus on what you NEED to know for your exams.</span></p>
+                </div>
+                
+                <div class="progress-tracker">
+                    <h3><span data-en="Essential Topics You'll Learn:" data-ar="المواضيع الأساسية التي ستتعلمها:">Essential Topics You'll Learn:</span></h3>
+                    <div class="lessons-overview">
+                        <div class="lesson-item">
+                            <span class="lesson-num">1</span>
+                            <span class="lesson-title"><span data-en="Introduction to C" data-ar="مقدمة إلى C">Introduction to C</span></span>
+                            <span class="status">📌 <span data-en="Start Here" data-ar="ابدأ هنا">Start Here</span></span>
+                        </div>
+                        <div class="lesson-item">
+                            <span class="lesson-num">2</span>
+                            <span class="lesson-title"><span data-en="Variables & Data Types" data-ar="المتغيرات وأنواع البيانات">Variables & Data Types</span></span>
+                        </div>
+                        <div class="lesson-item">
+                            <span class="lesson-num">3</span>
+                            <span class="lesson-title"><span data-en="Input & Output" data-ar="الإدخال والإخراج">Input & Output</span></span>
+                        </div>
+                        <div class="lesson-item">
+                            <span class="lesson-num">4</span>
+                            <span class="lesson-title"><span data-en="Operators & Math" data-ar="المعاملات والعمليات الحسابية">Operators & Math</span></span>
+                        </div>
+                        <div class="lesson-item">
+                            <span class="lesson-num">5</span>
+                            <span class="lesson-title"><span data-en="Control Structures (if/else)" data-ar="هياكل التحكم (if/else)">Control Structures (if/else)</span></span>
+                        </div>
+                        <div class="lesson-item">
+                            <span class="lesson-num">6</span>
+                            <span class="lesson-title"><span data-en="Loops" data-ar="الحلقات">Loops</span></span>
+                        </div>
+                        <div class="lesson-item">
+                            <span class="lesson-num">7</span>
+                            <span class="lesson-title"><span data-en="Functions" data-ar="الدوال">Functions</span></span>
+                        </div>
+                        <div class="lesson-item">
+                            <span class="lesson-num">8</span>
+                            <span class="lesson-title"><span data-en="Arrays & Strings" data-ar="المصفوفات والنصوص">Arrays & Strings</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tips-box">
+                    <h3>💡 <span data-en="How to Use This Guide:" data-ar="كيفية استخدام هذا الدليل:">How to Use This Guide:</span></h3>
+                    <ul>
+                        <li><span data-en="Each lesson is SHORT and focused on exam content" data-ar="كل درس قصير ومركز على محتوى الامتحان">Each lesson is SHORT and focused on exam content</span></li>
+                        <li><span data-en="Study the examples carefully" data-ar="ادرس الأمثلة بعناية">Study the examples carefully</span></li>
+                        <li><span data-en="Practice the exercises multiple times" data-ar="مارس التمارين عدة مرات">Practice the exercises multiple times</span></li>
+                        <li><span data-en="Memorize the code patterns" data-ar="احفظ أنماط الكود">Memorize the code patterns</span></li>
+                        <li><span data-en="Test code on an online compiler" data-ar="اختبر الكود على مترجم أونلاين">Test code on an online compiler</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lessons Section -->
+        <section id="lessons" class="section">
+            <h2>📚 <span data-en="Lessons" data-ar="الدروس">Lessons</span></h2>
+            <div class="lessons-grid">
+                <div class="lesson-card" onclick="loadLesson('lesson1')">
+                    <h3><span data-en="Introduction to C" data-ar="مقدمة إلى C">Introduction to C</span></h3>
+                    <p><span data-en="What is C and your first program" data-ar="ما هي لغة C وأول برنامج">What is C and your first program</span></p>
+                    <span class="difficulty"><span data-en="Beginner" data-ar="مبتدئ">Beginner</span></span>
+                </div>
+                <div class="lesson-card" onclick="loadLesson('lesson2')">
+                    <h3><span data-en="Variables & Data Types" data-ar="المتغيرات وأنواع البيانات">Variables & Data Types</span></h3>
+                    <p><span data-en="Store and use different types of data" data-ar="تخزين واستخدام أنواع مختلفة من البيانات">Store and use different types of data</span></p>
+                    <span class="difficulty"><span data-en="Beginner" data-ar="مبتدئ">Beginner</span></span>
+                </div>
+                <div class="lesson-card" onclick="loadLesson('lesson3')">
+                    <h3><span data-en="Input & Output" data-ar="الإدخال والإخراج">Input & Output</span></h3>
+                    <p><span data-en="Use printf() and scanf()" data-ar="استخدام printf() و scanf()">Use printf() and scanf()</span></p>
+                    <span class="difficulty"><span data-en="Beginner" data-ar="مبتدئ">Beginner</span></span>
+                </div>
+                <div class="lesson-card" onclick="loadLesson('lesson4')">
+                    <h3><span data-en="Operators" data-ar="المعاملات">Operators</span></h3>
+                    <p><span data-en="Arithmetic and comparison operators" data-ar="المعاملات الحسابية والمقارنة">Arithmetic and comparison operators</span></p>
+                    <span class="difficulty"><span data-en="Beginner" data-ar="مبتدئ">Beginner</span></span>
+                </div>
+                <div class="lesson-card" onclick="loadLesson('lesson5')">
+                    <h3><span data-en="Control Structures" data-ar="هياكل التحكم">Control Structures</span></h3>
+                    <p><span data-en="if/else/else if statements" data-ar="جمل if/else/else if">if/else/else if statements</span></p>
+                    <span class="difficulty"><span data-en="Intermediate" data-ar="متوسط">Intermediate</span></span>
+                </div>
+                <div class="lesson-card" onclick="loadLesson('lesson6')">
+                    <h3><span data-en="Loops" data-ar="الحلقات">Loops</span></h3>
+                    <p><span data-en="for, while, do-while loops" data-ar="حلقات for و while و do-while">for, while, do-while loops</span></p>
+                    <span class="difficulty"><span data-en="Intermediate" data-ar="متوسط">Intermediate</span></span>
+                </div>
+                <div class="lesson-card" onclick="loadLesson('lesson7')">
+                    <h3><span data-en="Functions" data-ar="الدوال">Functions</span></h3>
+                    <p><span data-en="Create and call functions" data-ar="إنشء واستدعاء الدوال">Create and call functions</span></p>
+                    <span class="difficulty"><span data-en="Intermediate" data-ar="متوسط">Intermediate</span></span>
+                </div>
+                <div class="lesson-card" onclick="loadLesson('lesson8')">
+                    <h3><span data-en="Arrays & Strings" data-ar="المصفوفات والنصوص">Arrays & Strings</span></h3>
+                    <p><span data-en="Arrays and character strings" data-ar="المصفوفات والنصوص النصية">Arrays and character strings</span></p>
+                    <span class="difficulty"><span data-en="Intermediate" data-ar="متوسط">Intermediate</span></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Examples Section -->
+        <section id="examples" class="section">
+            <h2>💻 <span data-en="Code Examples" data-ar="أمثلة الكود">Code Examples</span></h2>
+            <div class="examples-list">
+                <div class="example-item" onclick="loadExample('hello_world.c')" style="cursor: pointer;">
+                    <h4>hello_world.c</h4>
+                    <p><span data-en="Your first C program" data-ar="برنامجك الأول بلغة C">Your first C program</span></p>
+                </div>
+                <div class="example-item" onclick="loadExample('variables.c')" style="cursor: pointer;">
+                    <h4>variables.c</h4>
+                    <p><span data-en="Using variables and data types" data-ar="استخدام المتغيرات وأنواع البيانات">Using variables and data types</span></p>
+                </div>
+                <div class="example-item" onclick="loadExample('calculator.c')" style="cursor: pointer;">
+                    <h4>calculator.c</h4>
+                    <p><span data-en="Calculator using if/else" data-ar="آلة حاسبة باستخدام if/else">Calculator using if/else</span></p>
+                </div>
+                <div class="example-item" onclick="loadExample('loops_example.c')" style="cursor: pointer;">
+                    <h4>loops_example.c</h4>
+                    <p><span data-en="Different types of loops" data-ar="أنواع مختلفة من الحلقات">Different types of loops</span></p>
+                </div>
+                <div class="example-item" onclick="loadExample('input_output.c')" style="cursor: pointer;">
+                    <h4>input_output.c</h4>
+                    <p><span data-en="Using scanf() and printf()" data-ar="استخدام scanf() و printf()">Using scanf() and printf()</span></p>
+                </div>
+                <div class="example-item" onclick="loadExample('conditionals.c')" style="cursor: pointer;">
+                    <h4>conditionals.c</h4>
+                    <p><span data-en="Grade calculator with if/else if" data-ar="حاسبة الدرجات مع if/else if">Grade calculator with if/else if</span></p>
+                </div>
+                <div class="example-item" onclick="loadExample('nested_loops.c')" style="cursor: pointer;">
+                    <h4>nested_loops.c</h4>
+                    <p><span data-en="Nested loops for patterns" data-ar="الحلقات المتداخلة للأنماط">Nested loops for patterns</span></p>
+                </div>
+                <div class="example-item" onclick="loadExample('strings.c')" style="cursor: pointer;">
+                    <h4>strings.c</h4>
+                    <p><span data-en="Working with character arrays" data-ar="العمل مع مصفوفات الأحرف">Working with character arrays</span></p>
+                </div>
+                <div class="example-item" onclick="loadExample('array_operations.c')" style="cursor: pointer;">
+                    <h4>array_operations.c</h4>
+                    <p><span data-en="Array sum, max, min, reverse" data-ar="مجموع المصفوفة، الحد الأقصى، الحد الأدنى">Array sum, max, min, reverse</span></p>
+                </div>
+                <div class="example-item" onclick="loadExample('mathematical_operations.c')" style="cursor: pointer;">
+                    <h4>mathematical_operations.c</h4>
+                    <p><span data-en="Math and logical operations" data-ar="العمليات الحسابية والمنطقية">Math and logical operations</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Exercises Section -->
+        <section id="exercises" class="section">
+            <h2>✏️ <span data-en="Practice Exercises" data-ar="تمارين الممارسة">Practice Exercises</span></h2>
+            <div class="exercises-list">
+                <div class="exercise-item" onclick="loadExercise(1)" style="cursor: pointer;">
+                    <h4><span data-en="Exercise 1: Simple Output" data-ar="التمرين 1: الإخراج البسيط">Exercise 1: Simple Output</span></h4>
+                    <p><span data-en="Print text using printf()" data-ar="اطبع النص باستخدام printf()">Print text using printf()</span></p>
+                    <span class="difficulty"><span data-en="Easy" data-ar="سهل">Easy</span></span>
+                </div>
+                <div class="exercise-item" onclick="loadExercise(2)" style="cursor: pointer;">
+                    <h4><span data-en="Exercise 2: Variables" data-ar="التمرين 2: المتغيرات">Exercise 2: Variables</span></h4>
+                    <p><span data-en="Create variables and perform calculations" data-ar="إنشاء متغيرات وإجراء حسابات">Create variables and perform calculations</span></p>
+                    <span class="difficulty"><span data-en="Easy" data-ar="سهل">Easy</span></span>
+                </div>
+                <div class="exercise-item" onclick="loadExercise(3)" style="cursor: pointer;">
+                    <h4><span data-en="Exercise 3: Conditionals" data-ar="التمرين 3: الشروط">Exercise 3: Conditionals</span></h4>
+                    <p><span data-en="Use if/else statements" data-ar="استخدام جمل if/else">Use if/else statements</span></p>
+                    <span class="difficulty"><span data-en="Medium" data-ar="متوسط">Medium</span></span>
+                </div>
+                <div class="exercise-item" onclick="loadExercise(4)" style="cursor: pointer;">
+                    <h4><span data-en="Exercise 4: Loops" data-ar="التمرين 4: الحلقات">Exercise 4: Loops</span></h4>
+                    <p><span data-en="Use for loop for repetition" data-ar="استخدام حلقة for للتكرار">Use for loop for repetition</span></p>
+                    <span class="difficulty"><span data-en="Medium" data-ar="متوسط">Medium</span></span>
+                </div>
+                <div class="exercise-item" onclick="loadExercise(5)" style="cursor: pointer;">
+                    <h4><span data-en="Exercise 5: Mixed Exercises" data-ar="التمرين 5: تمارين مختلطة">Exercise 5: Mixed Exercises</span></h4>
+                    <p><span data-en="Combine multiple concepts" data-ar="دمج مفاهيم متعددة">Combine multiple concepts</span></p>
+                    <span class="difficulty"><span data-en="Medium" data-ar="متوسط">Medium</span></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Puzzles Section -->
+        <section id="puzzles" class="section">
+            <h2>🧩 <span data-en="Programming Puzzles" data-ar="ألغاز برمجية">Programming Puzzles</span></h2>
+            <p class="section-subtitle"><span data-en="Guess the output! What will this code print?" data-ar="اخمن الناتج! ماذا سيطبع هذا الكود؟">Guess the output! What will this code print?</span></p>
+            <div class="puzzles-list">
+                <div class="puzzle-item" onclick="loadPuzzle(1)" style="cursor: pointer;">
+                    <h4><span data-en="Puzzle 1: Simple Math" data-ar="اللغز 1: عملية حسابية بسيطة">Puzzle 1: Simple Math</span></h4>
+                    <p><span data-en="What's the output?" data-ar="ما هو الناتج؟">What's the output?</span></p>
+                    <span class="difficulty"><span data-en="Easy" data-ar="سهل">Easy</span></span>
+                </div>
+                <div class="puzzle-item" onclick="loadPuzzle(2)" style="cursor: pointer;">
+                    <h4><span data-en="Puzzle 2: Modulo Operation" data-ar="اللغز 2: عملية Modulo">Puzzle 2: Modulo Operation</span></h4>
+                    <p><span data-en="Understand the % operator" data-ar="فهم معامل %">Understand the % operator</span></p>
+                    <span class="difficulty"><span data-en="Easy" data-ar="سهل">Easy</span></span>
+                </div>
+                <div class="puzzle-item" onclick="loadPuzzle(3)" style="cursor: pointer;">
+                    <h4><span data-en="Puzzle 3: Loop Output" data-ar="اللغز 3: ناتج الحلقة">Puzzle 3: Loop Output</span></h4>
+                    <p><span data-en="What does this loop print?" data-ar="ماذا تطبع هذه الحلقة؟">What does this loop print?</span></p>
+                    <span class="difficulty"><span data-en="Easy" data-ar="سهل">Easy</span></span>
+                </div>
+                <div class="puzzle-item" onclick="loadPuzzle(4)" style="cursor: pointer;">
+                    <h4><span data-en="Puzzle 4: Variable Update" data-ar="اللغز 4: تحديث المتغير">Puzzle 4: Variable Update</span></h4>
+                    <p><span data-en="Track variable changes" data-ar="تتبع التغييرات">Track variable changes</span></p>
+                    <span class="difficulty"><span data-en="Medium" data-ar="متوسط">Medium</span></span>
+                </div>
+                <div class="puzzle-item" onclick="loadPuzzle(5)" style="cursor: pointer;">
+                    <h4><span data-en="Puzzle 5: Combine Concepts" data-ar="اللغز 5: دمج المفاهيم">Puzzle 5: Combine Concepts</span></h4>
+                    <p><span data-en="Multiple operations" data-ar="عمليات متعددة">Multiple operations</span></p>
+                    <span class="difficulty"><span data-en="Medium" data-ar="متوسط">Medium</span></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resources Section -->
+        <section id="resources" class="section">
+            <h2>📖 <span data-en="Resources & Tips" data-ar="الموارد والنصائح">Resources & Tips</span></h2>
+            <div class="resources-content">
+                <h3><span data-en="How to Test Your Code:" data-ar="كيفية اختبار الكود:">How to Test Your Code:</span></h3>
+                <ul>
+                    <li><strong><span data-en="Online (Easiest):" data-ar="أونلاين (الأسهل):">Online (Easiest):</span></strong> <span data-en="Use onlinegdb.com - no installation needed" data-ar="استخدم onlinegdb.com - لا يتطلب تثبيت">Use onlinegdb.com - no installation needed</span></li>
+                    <li><strong><span data-en="Windows Command Line:" data-ar="سطر أوامر Windows:">Windows Command Line:</span></strong> <span data-en="gcc program.c -o program && program" data-ar="gcc program.c -o program && program">gcc program.c -o program && program</span></li>
+                </ul>
+                
+                <h3><span data-en="Key Points to Remember for Exams:" data-ar="النقاط الأساسية للامتحانات:">Key Points to Remember for Exams:</span></h3>
+                <ul>
+                    <li><code>#include &lt;stdio.h&gt;</code> - <span data-en="Always include this" data-ar="ادرجها دائماً">Always include this</span></li>
+                    <li><code>int main() { ... return 0; }</code> - <span data-en="Every program needs this" data-ar="كل برنامج يحتاج هذا">Every program needs this</span></li>
+                    <li><code>printf()</code> - <span data-en="For output" data-ar="للإخراج">For output</span></li>
+                    <li><code>scanf()</code> - <span data-en="For input (don't forget &)" data-ar="للإدخال (لا تنسى &)">For input (don't forget &)</span></li>
+                    <li><code>=</code> - <span data-en="Assignment" data-ar="الإسناد">Assignment</span></li>
+                    <li><code>==</code> - <span data-en="Comparison" data-ar="المقارنة">Comparison</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Lesson Content Modal -->
+        <div id="lessonModal" class="modal" style="display: none;">
+            <div class="modal-content">
+                <span class="close-btn" onclick="closeLessonModal()">&times;</span>
+                <div id="lessonContent"></div>
+                <div id="puzzleGuessSection" style="display: none; margin-top: 20px; border-top: 2px solid #667eea; padding-top: 20px;">
+                    <h3 data-en="Your Guess:" data-ar="خمينتك:">Your Guess:</h3>
+                    <div style="display: flex; gap: 10px; margin-top: 10px;">
+                        <input type="text" id="puzzleAnswer" placeholder="Enter your answer..." data-placeholder-en="Enter your answer..." data-placeholder-ar="أدخل إجابتك..." style="flex: 1; padding: 10px; border: 2px solid #ddd; border-radius: 5px; font-size: 16px;">
+                        <button onclick="checkPuzzleAnswer()" class="puzzle-check-btn" data-en="Check Answer" data-ar="تحقق">Check Answer</button>
+                    </div>
+                    <div id="puzzleResult" style="margin-top: 15px;"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
